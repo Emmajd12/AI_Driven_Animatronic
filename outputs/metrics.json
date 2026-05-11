@@ -1,0 +1,32 @@
+{
+  "baseline_direct_response_classifier": {
+    "accuracy": 0.5079365079365079,
+    "macro_precision": 0.47232142857142856,
+    "macro_recall": 0.47000000000000003,
+    "macro_f1": 0.4323443223443223,
+    "weighted_precision": 0.504724111866969,
+    "weighted_recall": 0.5079365079365079,
+    "weighted_f1": 0.4647072504215362
+  },
+  "hybrid_final_model": {
+    "category_model": {
+      "accuracy": 0.7936507936507936,
+      "macro_precision": 0.8386243386243386,
+      "macro_recall": 0.8117283950617283,
+      "macro_f1": 0.7795177731239112,
+      "weighted_precision": 0.8631897203325775,
+      "weighted_recall": 0.7936507936507936,
+      "weighted_f1": 0.784187990253025
+    },
+    "response_model": {
+      "accuracy": 0.5396825396825397,
+      "macro_precision": 0.4844047619047619,
+      "macro_recall": 0.5266666666666666,
+      "macro_f1": 0.4816697191697192,
+      "weighted_precision": 0.5078987150415721,
+      "weighted_recall": 0.5396825396825397,
+      "weighted_f1": 0.4981035719130957,
+      "top_3_accuracy": 0.7301587301587301
+    }
+  }
+}
